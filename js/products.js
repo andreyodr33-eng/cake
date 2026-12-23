@@ -112,7 +112,8 @@ async function loadProducts() {
 
         category: p.category,
 
-        image: p.image || (backup ? backup.image : "")
+        image: p.image || (backup ? backup.image : ""),
+        description: p.Description || p.description ||  ""
 
       };
 
