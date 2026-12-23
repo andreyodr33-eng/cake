@@ -242,7 +242,7 @@ localStorage.setItem("cart", JSON.stringify(cart));
 
 updateCartCount();
 
-alert("Добавлено в корзину: 1");
+showCartNotice();
 
 }
 //Запуск загрузки каталога
