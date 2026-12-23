@@ -198,7 +198,16 @@ document.querySelectorAll(".filter-btn")
 
 });
 
-// Добавление в корзину
+function showCartNotice() {
+
+const notice = document.getElementById("cartNotice");
+
+notice.classList.add("show");
+
+setTimeout(() => {
+    notice.classList.remove("show");
+}, 1500);
+}
 
 // Добавление товара в корзину
 
