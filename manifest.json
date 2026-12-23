@@ -1,6 +1,6 @@
 {
   "name": "cake shop",
-  "short_name": "bar",
+  "short_name": "shop",
   "start_url": "/cake/",
   "display": "standalone",
   "background_color": "#FFF4E8",
