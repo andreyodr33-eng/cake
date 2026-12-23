@@ -135,7 +135,6 @@ async function loadProducts() {
 
 // Отображение товаров
 
-
 function renderProducts() {
 
 const container = document.getElementById("productList");
@@ -156,6 +155,12 @@ container.innerHTML = filtered.map(p => `
       <img class="dish-img"
         src="${p.image}"
         alt="${p.name}">
+
+      ${p.description ? `
+        <div class="product-description">
+          ${p.description}
+        </div>
+      ` : ""}
 
     </div>
 
@@ -180,6 +185,7 @@ container.innerHTML = filtered.map(p => `
 `).join("");
 
 }
+
 
           
 
