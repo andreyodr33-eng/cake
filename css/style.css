@@ -184,3 +184,20 @@ header {
     opacity: 1;
     visibility: visible;
 }
+/* ===== ОПИСАНИЕ УВЕЛИЧЕННОГО ФОТО ===== */
+
+.product-description {
+    display: none;
+}
+
+.card-zoom.active .product-description {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    color: #594338;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+    padding: 15px 5px;
+    overflow-y: auto;
+}
