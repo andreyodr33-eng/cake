@@ -160,3 +160,27 @@ header {
     background-color: #A66B55;
     color: #FFFFFF;
 }
+/* ===== УВЕДОМЛЕНИЕ О ДОБАВЛЕНИИ В КОРЗИНУ ===== */
+
+.cart-notice {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #FFFFFF;
+    color: #198754;
+    border: 1.5px solid #198754;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    z-index: 10000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease;
+}
+
+.cart-notice.show {
+    opacity: 1;
+    visibility: visible;
+}
