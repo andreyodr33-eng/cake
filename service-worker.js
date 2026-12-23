@@ -1,11 +1,11 @@
-const CACHE_NAME = "cake shop-v1";
+const CACHE_NAME = "cake shop-v2";
 
 // Основные файлы приложения
 const APP_FILES = [
 "./",
 "./index.html",
-"./cart.html,
-"./payment.html,
+"./cart.html",
+"./payment.html",
 "./manifest.json",
 "./icon-512.png",
 "./icon-192.png",
@@ -56,7 +56,7 @@ const names = await caches.keys();
 await Promise.all(
   names
     .filter(name =>
-      name.startsWith("bar-pwa-") &&
+      name.startsWith("cake-shop-") &&
       name !== CACHE_NAME
     )
     .map(name => caches.delete(name))
