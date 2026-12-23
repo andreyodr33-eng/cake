@@ -1,4 +1,4 @@
-/* ОСНОВНОЙ ФОН */
+/* ===== ОСНОВНОЙ ФОН ===== */
 
 body {
     background-color: #FFF4E8;
@@ -6,143 +6,17 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* ШАПКА */
+/* ===== ШАПКА И КОРЗИНА ===== */
 
 header {
     background-color: #FFF4E8;
 }
 
-header h2 {
-    color: #A66B55;
-    font-weight: bold;
-}
-
-/* ССЫЛКА НА КОРЗИНУ */
-
 .cart-link {
     color: #A66B55;
     text-decoration: none;
     font-weight: bold;
-    font-size: 17px;
-}
-
-#cartCount {
-    background-color: #E9B8A8;
-    color: #594338;
-    padding: 4px 9px;
-    border-radius: 50%;
-}
-/* КАТЕГОРИИ */
-
-.categories {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.filter-btn {
-    background-color: #FFFFFF;
-    color: #A66B55;
-    border: 2.5px solid #A66B55;
-    border-radius: 20px;
-    padding: 8px 18px;
-    font-weight: 600;
-    transition: all 0.2s ease;
-}
-
-.filter-btn:hover {
-    background-color: #F5E3D8;
-    color: #8B5945;
-    border-color: #8B5945;
-}
-
-.filter-btn.active {
-    background-color: #A66B55;
-    color: #FFFFFF;
-    border: 2.5px solid #A66B55;
-}
-
-/* ВЫБРАННАЯ КАТЕГОРИЯ */
-
-.filter-btn.active {
-    background-color: #A66B55;
-    color: #FFFFFF;
-    border-color: #A66B55;
-}
-
-/* КАРТОЧКИ ТОВАРОВ */
-
-.product-card {
-    background-color: #FFFFFF;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 3px 12px rgba(100, 65, 45, 0.10);
-    height: 100%;
-    transition: transform 0.2s;
-}
-
-.product-card:hover {
-    transform: translateY(-3px);
-}
-
-/* ФОТОГРАФИИ */
-
-.product-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-/* ИНФОРМАЦИЯ О ТОВАРЕ */
-
-.product-info {
-    padding: 12px;
-}
-
-.product-name {
-    color: #594338;
-    font-weight: bold;
-    font-size: 16px;
-}
-
-.product-price {
-    color: #A66B55;
-    font-weight: bold;
-    font-size: 18px;
-    margin-top: 6px;
-}
-
-/* КОЛИЧЕСТВО */
-
-.quantity {
-    border: 1px solid #E9B8A8;
-    border-radius: 8px;
-}
-
-/* КНОПКИ КОРЗИНЫ В КАРТОЧКАХ */
-
-.add-cart {
-    background-color: #FFFFFF;
-    color: #A66B55;
-    border: 2.5px solid #A66B55;
-    border-radius: 10px;
-    padding: 5px 14px;
-    cursor: pointer;
     font-size: 20px;
-    transition: all 0.2s ease;
-}
-
-.add-cart:hover {
-    background-color: #A66B55;
-    color: #FFFFFF;
-}
-/* СЧЁТЧИК КОРЗИНЫ */
-
-.cart-link {
-    color: #A66B55;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 17px;
 }
 
 #cartCount {
@@ -154,8 +28,135 @@ header h2 {
     padding: 0 7px;
     background-color: #FFFFFF;
     color: #A66B55;
-    border: 2.5px solid #A66B55;
+    border: 2px solid #A66B55;
     border-radius: 50%;
     font-weight: bold;
-    margin-left: 5px;
+    margin-left: 4px;
+}
+
+/* ===== КАТЕГОРИИ ===== */
+
+.categories {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    flex: 1;
+    min-width: 0;
+    background-color: #FFFFFF;
+    color: #A66B55;
+    border: 1.5px solid #A66B55;
+    border-radius: 14px;
+    padding: 7px 3px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #A66B55;
+    color: #FFFFFF;
+    border-color: #A66B55;
+}
+
+/* ===== КАРТОЧКИ ТОВАРОВ ===== */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(100, 65, 45, 0.10);
+}
+
+/* ===== ФОТОГРАФИИ ===== */
+
+.card-zoom {
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dish-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* ===== УВЕЛИЧЕНИЕ ФОТОГРАФИИ ===== */
+
+.card-zoom.active {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #FFFFFF;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card-zoom.active img {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* ===== ИНФОРМАЦИЯ О ТОВАРЕ ===== */
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 10px;
+}
+
+.product-name {
+    color: #594338;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1.3;
+    min-height: 2.6em;
+}
+
+.product-price {
+    color: #A66B55;
+    font-weight: bold;
+    font-size: 17px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+/* ===== КНОПКА ДОБАВЛЕНИЯ ===== */
+
+.add-cart {
+    margin-top: auto;
+    width: 100%;
+    background-color: #FFFFFF;
+    color: #A66B55;
+    border: 1.5px solid #A66B55;
+    border-radius: 9px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: all 0.2s ease;
+}
+
+.add-cart:hover {
+    background-color: #A66B55;
+    color: #FFFFFF;
 }
