@@ -134,51 +134,53 @@ async function loadProducts() {
 
 // Отображение товаров
 
+
 function renderProducts() {
 
-  const container = document.getElementById("productList");
+const container = document.getElementById("productList");
 
-  const filtered = selectedCategory === "All"
+const filtered = selectedCategory === "All"
+? products
+: products.filter(p => p.category === selectedCategory);
 
-    ? products
+container.innerHTML = filtered.map(p => `
 
-    : products.filter(p => p.category === selectedCategory);
+<div class="col-6 col-md-4 col-lg-3">
 
-  container.innerHTML = filtered.map(p => `
+  <div class="product-card">
 
-    <div class="col-6 col-md-4 col-lg-3">
+    <div class="card-zoom"
+      onclick="this.classList.toggle('active')">
 
-      <div class="product-card">
-
-        <img src="${p.image}" alt="${p.name}">
-
-        <div class="product-info">
-
-          <div class="product-name">${p.name}</div>
-
-          <div class="product-price">€${p.price.toFixed(2)}</div>
-
-          <div class="d-flex gap-2 mt-2">
-
-            <input type="number" class="form-control quantity"
-
-              id="qty-${p.id}" value="1" min="1">
-
-            <button class="add-cart"
-
-              onclick="addToCart('${p.id}')">🛒</button>
-
-          </div>
-
-        </div>
-
-      </div>
+      <img class="dish-img"
+        src="${p.image}"
+        alt="${p.name}">
 
     </div>
 
-  `).join("");
+    <div class="product-info">
+
+      <div class="product-name">${p.name}</div>
+
+      <div class="product-price">
+        €${p.price.toFixed(2)}
+      </div>
+
+      <button class="add-cart"
+        onclick="addToCart('${p.id}')">
+        🛒
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+`).join("");
 
 }
+
+          
 
 // Переключение категорий
 
@@ -198,15 +200,9 @@ document.querySelectorAll(".filter-btn")
 
 // Добавление в корзину
 
-function addToCart(id) {
-const quantity = Number(
-document.getElementById(`qty-${id}`).value
-);
+// Добавление товара в корзину
 
-if (!Number.isInteger(quantity) || quantity < 1) {
-alert("Введите корректное количество");
-return;
-}
+function addToCart(id) {
 
 const product = products.find(
 p => String(p.id) === String(id)
@@ -221,19 +217,24 @@ item => String(item.id) === String(id)
 );
 
 if (existingItem) {
-existingItem.quantity += quantity;
+
+existingItem.quantity += 1;
 } else {
+
 cart.push({
-id: product.id,
-name: product.name,
-price: Number(product.price),
-quantity: quantity
+  id: product.id,
+  name: product.name,
+  price: Number(product.price),
+  quantity: 1
 });
 }
 
 localStorage.setItem("cart", JSON.stringify(cart));
+
 updateCartCount();
-alert("Добавлено в корзину: " + quantity);
+
+alert("Добавлено в корзину: 1");
+
 }
 //Запуск загрузки каталога
  loadProducts();
@@ -254,5 +255,8 @@ alert("Добавлено в корзину: " + quantity);
 }
 //Обновление счётчика
  updateCartCount();
+
+
+
 
 
