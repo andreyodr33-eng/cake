@@ -201,3 +201,40 @@ header {
     padding: 15px 5px;
     overflow-y: auto;
 }
+/* Компактные фотографии */
+
+.card-zoom {
+    width: calc(100% - 20px);
+    margin: 10px auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.dish-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Цена и корзина в одной строке */
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.product-price {
+    margin: 0;
+}
+
+.add-cart {
+    width: 48px;
+    min-width: 48px;
+    height: 40px;
+    padding: 4px;
+    font-size: 19px;
+}
