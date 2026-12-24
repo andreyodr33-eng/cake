@@ -238,3 +238,9 @@ header {
     padding: 4px;
     font-size: 19px;
 }
+.add-cart:hover,
+.add-cart:active {
+    background-color: #F3E9E2;
+    color: #A66B55;
+    border-color: #A66B55;
+}
