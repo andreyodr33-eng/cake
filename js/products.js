@@ -167,7 +167,7 @@ container.innerHTML = filtered.map(p => `
     <div class="product-info">
 
       <div class="product-name">${p.name}</div>
-
+     <div class="product-bottom">
       <div class="product-price">
         €${p.price.toFixed(2)}
       </div>
@@ -176,7 +176,7 @@ container.innerHTML = filtered.map(p => `
         onclick="addToCart('${p.id}')">
         🛒
       </button>
-
+       </div>
     </div>
 
   </div>
