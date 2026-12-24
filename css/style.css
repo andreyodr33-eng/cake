@@ -244,3 +244,33 @@ header {
     color: #A66B55;
     border-color: #A66B55;
 }
+/* ===== КНОПКИ КОРЗИНЫ ===== */
+
+.cart-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.back-to-shop,
+.checkout-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 6px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-to-shop {
+    background-color: #FFFFFF;
+    color: #A66B55;
+    border: 1.5px solid #A66B55;
+}
+
+.checkout-btn {
+    background-color: #A66B55;
+    color: #FFFFFF;
+    border: 1.5px solid #A66B55;
+}
