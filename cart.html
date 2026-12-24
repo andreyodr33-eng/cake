@@ -15,9 +15,7 @@
 
 <header class="container py-3">
   <h2>Корзина</h2>
-  <a href="index.html" class="cart-link">
-    ← Продолжить покупки
-  </a>
+  
 </header>
 
 <main class="container py-3">
@@ -25,9 +23,15 @@
   <div id="cartItems"></div>
 
   <div id="cartTotal" class="mt-4"></div>
-  <button id="checkoutBtn" class="btn btn-dark mt3">
-   Оформить заказ
+  <div class="d-flex gap-2 mt-4">
+  <a href="index.html" class="btn btn-outline-secondary flex-fill">
+    Вернуться к покупкам
+  </a>
+
+  <button id="checkoutBtn" class="btn btn-dark flex-fill">
+    Оформить заказ
   </button>
+</div>
   <div id="checkoutForm" style="display:none;" class="mt-4">
 
   <h3>Данные для заказа</h3>
