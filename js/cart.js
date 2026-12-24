@@ -32,12 +32,18 @@ return `
     <div class="d-flex justify-content-between align-items-center mt-2">
       <span>€${item.price.toFixed(2)}</span>
 
-      <div class="d-flex align-items-center gap-2">
-        <button onclick="changeQuantity(${index}, -1)">−</button>
-        <span>${item.quantity}</span>
-        <button onclick="changeQuantity(${index}, 1)">+</button>
-        <button onclick="removeItem(${index})">Удалить</button>
-      </div>
+      <div class="cart-controls">
+          <button class="quantity-btn"
+               onclick="changeQuantity(${index}, -1)">−</button>
+
+         <span class="quantity-value">${item.quantity}</span>
+
+         <button class="quantity-btn"
+               onclick="changeQuantity(${index}, 1)">+</button>
+
+          <button class="remove-btn"
+              onclick="removeItem(${index})">🗑</button>
+       </div>
     </div>
 
     <div class="text-end mt-2">
