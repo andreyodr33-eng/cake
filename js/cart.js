@@ -82,11 +82,16 @@ renderCart();
 const checkoutBtn = document.getElementById("checkoutBtn");
 const checkoutForm = document.getElementById("checkoutForm");
 
+const cartActions = document.getElementById("cartActions");
+
 if (checkoutBtn && checkoutForm) {
-  checkoutBtn.addEventListener("click", function() {
-    checkoutForm.style.display = "block";
-    checkoutBtn.style.display = "none";
-  });
+checkoutBtn.addEventListener("click", function() {
+checkoutForm.style.display = "block";
+
+if (cartActions) {
+  cartActions.style.display = "none";
+}
+});
 }
 const deliveryType = document.getElementById("deliveryType");
 const addressBlock = document.getElementById("addressBlock");
