@@ -331,3 +331,41 @@ header {
     min-width: 0;
     text-align: center;
 }
+#splash{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+#splash img{
+
+    width:180px;
+    height:180px;
+
+}
+
+#splash h2{
+
+    margin-top:15px;
+
+    color:#1976d2;
+
+} 
