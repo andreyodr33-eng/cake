@@ -319,3 +319,6 @@ header {
     padding: 0;
     line-height: 1;
 }
+#sendOrderBtn {
+    width: 100%;
+}
