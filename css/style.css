@@ -319,6 +319,15 @@ header {
     padding: 0;
     line-height: 1;
 }
-#sendOrderBtn {
+.cart-actions {
+    display: flex;
+    gap: 10px;
     width: 100%;
+}
+
+.back-to-shop,
+.checkout-btn {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
 }
