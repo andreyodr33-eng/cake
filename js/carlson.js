@@ -49,7 +49,7 @@ function flyCarlson() {
         );
 
         sprite.src = frames[frameIndex];
-        sprite.style.left =ое движени
+        sprite.style.left = `${x}px`;
 
         // В конце Карлсон исчезает
         if (progress > 0.94) {
