@@ -52,11 +52,11 @@ function flyCarlson() {
         sprite.style.left = `${x}px`;
 
         // В конце Карлсон исчезает
-        if (progress > 0.94) {
-            sprite.style.opacity = String(
-                1 - (progress - 0.94) / 0.06
-            );
-        }
+       // if (progress > 0.94) {
+           // sprite.style.opacity = String(
+              //  1 - (progress - 0.94) / 0.06
+          //  );
+      //  }
 
         if (progress < 1) {
             requestAnimationFrame(animate);
