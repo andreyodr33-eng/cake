@@ -7,7 +7,7 @@ if (!stage || !sprite || !cart) return;
 
 const frames = Array.from(
     { length: 12 },
-    (_, i) => icons/icon_${i + 1}.png
+    (_, i) => `icons/icon_${i + 1}.png`
 );
 
 // Подготавливаем все 12 изображений
