@@ -393,7 +393,7 @@ header {
     height: 108px;
     object-fit: contain;
     left: -120px;
-    top: 10%;
+    top: 5%;
     transform: translateY(-50%);
     display: none;
     z-index: 1;
