@@ -26,7 +26,7 @@ function flyCarlson() {
 
     const startX = -imageWidth - 10;
     const endX =
-        cartRect.left - stageRect.left - imageWidth + 5;
+        cartRect.left - stageRect.left - imageWidth + 6;
 
     const startTime = performance.now();
 
