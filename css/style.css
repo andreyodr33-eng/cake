@@ -398,8 +398,9 @@ header {
     display: none;
     z-index: 1;
 }
-
 .cart-link {
     position: relative;
     z-index: 2;
+    margin-left: auto;
 }
+
