@@ -21,20 +21,20 @@ function flyCake() {
     // Начало полёта — возле рук Карлсона
     const startX =
         carlsonRect.left - stageRect.left +
-        carlsonRect.width * 0.68;
+        carlsonRect.width * 0.72;
 
     const startY =
         carlsonRect.top - stageRect.top +
-        carlsonRect.height * 0.55;
+        carlsonRect.height * 0.48;
 
-    // Конец полёта — центр корзины
+    // Конец полёта — на уровне колёсиков корзины
     const endX =
         cartRect.left - stageRect.left +
         cartRect.width / 2 - finalSize / 2;
 
     const endY =
         cartRect.top - stageRect.top +
-        cartRect.height / 2 - finalSize / 2;
+        cartRect.height * 0.82 - finalSize / 2;
 
     const startTime = performance.now();
 
@@ -50,7 +50,7 @@ function flyCake() {
         );
 
         const controlX = (startX + endX) / 2;
-        const controlY = Math.min(startY, endY) - 35;
+        const controlY = startY + (endY - startY) * 0.5 - 8;
 
         const x =
             (1 - progress) ** 2 * startX +
