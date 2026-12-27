@@ -20,12 +20,12 @@ function flyCake() {
 
     // Начало полёта — возле рук Карлсона
     const startX =
-        carlsonRect.left - stageRect.left +
-        carlsonRect.width * 0.72;
+        carlsonRect.left - stageRect.left + 76;
+        
 
     const startY =
-        carlsonRect.top - stageRect.top +
-        carlsonRect.height * 0.48;
+        carlsonRect.top - stageRect.top + 28;
+        
 
     // Конец полёта — на уровне колёсиков корзины
     const endX =
