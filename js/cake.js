@@ -6,7 +6,7 @@ const cart = document.querySelector(".cart-link");
 
 if (!stage || !carlson || !cake || !cart) return;
 
-const cakeSize = 50;
+const cakeSize = 30;
 const finalSize = 18;
 const cakeDuration = 850;
 
