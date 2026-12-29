@@ -1,4 +1,4 @@
-const CACHE_NAME = "cake shop-v2";
+const CACHE_NAME = "cake shop-v3";
 
 // Основные файлы приложения
 const APP_FILES = [
