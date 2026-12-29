@@ -17,7 +17,8 @@ const APP_FILES = [
 "./js/cart.js",
 "./js/admin.js",
 "./js/cake.js",
-"./js/carlson.js"
+"./js/carlson.js",
+"./js/splash.js"  
 ];
 
 // =====================================
