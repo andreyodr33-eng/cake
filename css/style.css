@@ -1,9 +1,10 @@
 /* ===== ОСНОВНОЙ ФОН ===== */
-
 body {
     background-color: #FFF4E8;
-    color: #594338;
-    font-family: Arial, sans-serif;
+    background-image: url("../images/bakery-pattern.webp");
+    background-repeat: repeat;
+    background-size: 470px auto;
+    background-position: top center;
 }
 
 /* ===== ШАПКА И КОРЗИНА ===== */
