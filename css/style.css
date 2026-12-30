@@ -1,7 +1,7 @@
 /* ===== ОСНОВНОЙ ФОН ===== */
 body {
     background-color: #FFF4E8;
-    background-image: url("../images/bakery-pattern.webp");
+    background-image: url("../icons/bakery-pattern.webp");
     background-repeat: repeat;
     background-size: 470px auto;
     background-position: top center;
