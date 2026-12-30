@@ -194,12 +194,12 @@ header {
 
 .card-zoom.active .product-description {
     display: block;
-    width: 100%;
-    max-width: 600px;
+    width: min(100%, 600px}
+    margin-inline: auto;
     color: #594338;
     font-size: 16px;
     line-height: 1.5;
-    text-align: left;
+    text-align: center;
     padding: 15px 5px;
     overflow-y: auto;
 }
