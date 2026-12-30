@@ -1,4 +1,4 @@
-const CACHE_NAME = "cake shop-v3";
+const CACHE_NAME = "cake shop-v4";
 
 // Основные файлы приложения
 const APP_FILES = [
@@ -11,6 +11,7 @@ const APP_FILES = [
 "./icon-192.png",
 "./icon-180.png",
 "./icon-32.png",
+"./icons/bakery-pattern.webp",  
 "./css/style.css",
 "./js/products.js",
 "./js/payment.js",
