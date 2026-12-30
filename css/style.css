@@ -10,7 +10,7 @@ body {
 /* ===== ШАПКА И КОРЗИНА ===== */
 
 header {
-    background-color: #FFF4E8;
+    background-color: transparent;
 }
 
 .cart-link {
