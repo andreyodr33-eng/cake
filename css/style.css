@@ -373,14 +373,6 @@ header {
 } 
 /* Область анимации Карлсона */
 
-.shop-header {
-    position: relative;
-    min-height: 116px;
-}
-
-.shop-header > .d-flex {
-    min-height: 100px;
-}
 
 .carlson-stage {
     position: absolute;
