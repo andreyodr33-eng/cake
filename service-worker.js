@@ -60,7 +60,7 @@ const names = await caches.keys();
 await Promise.all(
   names
     .filter(name =>
-      name.startsWith("cake-shop-") &&
+      name.startsWith("cake shop-") &&
       name !== CACHE_NAME
     )
     .map(name => caches.delete(name))
